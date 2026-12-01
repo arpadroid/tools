@@ -1,6 +1,6 @@
 /* eslint-disable security/detect-non-literal-regexp */
 import { mergeObjects } from '@arpadroid/tools-iso';
-import { dummySignal, observerMixin } from '@arpadroid/signals';
+import { dummySignal, observerMixin, dummyListener } from '@arpadroid/signals';
 import { sanitizeSearchInput } from '@arpadroid/tools-iso';
 /**
  * @typedef {import('@arpadroid/signals/observerTool').ObserverType} ObserverType
@@ -84,6 +84,7 @@ export class SearchTool {
      */
     constructor(input, config = {}) {
         this.signal = dummySignal;
+        this.on = dummyListener;
         observerMixin(this);
         this.onSearchInput = this.onSearchInput.bind(this);
         this.onSearchNode = this.onSearchNode.bind(this);
@@ -186,7 +187,7 @@ export class SearchTool {
         const { debounceDelay } = this.config || {};
         clearTimeout(this._searchTimeout);
         this._searchTimeout = setTimeout(() => {
-            if (this.input?.value && this.input?.value !== this._prevValue) {
+            if (typeof this.input?.value === 'string' && this.input?.value !== this._prevValue) {
                 this.doSearch(this.onSearchEvent);
             }
             this._prevValue = this.input?.value || '';
@@ -211,6 +212,11 @@ export class SearchTool {
         }
         if (node instanceof HTMLElement && event && hideNonMatches) {
             node.style.display = isMatch ? '' : 'none';
+            if (isMatch) {
+                node.removeAttribute('aria-hidden');
+            } else {
+                node.setAttribute('aria-hidden', 'true');
+            }
         }
     }
 }
