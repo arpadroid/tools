@@ -3,6 +3,7 @@
     "version": "0.0.3",
     "description": "A modern front-end-focused JavaScript utility library.",
     "exports": {
+        "./arpadroid.config": "./src/arpadroid.config.js",
         ".": {
             "types": "./dist/@types/types.compiled.d.ts",
             "import": "./dist/arpadroid-tools.js"
@@ -27,7 +28,6 @@
     "files": [
         "src/",
         "!src/**/*.test.js",
-        "!src/arpadroid.config.js",
         "!src/rollup.config.mjs",
         "dist/",
         "!dist/@types/**/*.test.d.ts",
@@ -87,7 +87,7 @@
     },
     "peerDependencies": {
         "@arpadroid/signals": "^0.0.2",
-        "@arpadroid/tools-iso": "^0.0.2"
+        "@arpadroid/tools-iso": "^0.0.3"
     },
     "devDependencies": {
         "@arpadroid/module": "file:../module",

@@ -15,11 +15,17 @@ describe('domStringTool', () => {
             expect(id).toBe('test-id');
         });
         it('should handle environment without window', () => {
-            const originalWindow = global.window;
-            Reflect.deleteProperty(global, 'window');
-            const id = getSafeHtmlId('test-id');
-            expect(id).toBe('test-id');
-            global.window = originalWindow;
+            const windowDescriptor = Object.getOwnPropertyDescriptor(globalThis, 'window');
+            Reflect.deleteProperty(globalThis, 'window');
+
+            try {
+                const id = getSafeHtmlId('test-id');
+                expect(id).toBe('test-id');
+            } finally {
+                if (windowDescriptor) {
+                    Object.defineProperty(globalThis, 'window', windowDescriptor);
+                }
+            }
         });
         it.each(['Hello World!', 'Test@#$%ID', 'test---id'])('should mechanize %s', input => {
             const id = getSafeHtmlId(input);
