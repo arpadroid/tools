@@ -2,6 +2,12 @@
 
 All notable changes to `@arpadroid/tools` will be documented in this file.
 
+## 0.1.2 - 2026-12-24
+
+### Fixed
+
+- Allow `@arpadroid/tools-iso` versions from `0.0.3` through the end of the `0.0.x` line.
+
 ## 0.1.1 - 2026-12-24
 
 ### Fixed

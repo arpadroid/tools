@@ -1,6 +1,6 @@
 {
     "name": "@arpadroid/tools",
-    "version": "0.1.1",
+    "version": "0.1.2",
     "description": "A modern front-end-focused JavaScript utility library.",
     "exports": {
         "./arpadroid.config": "./src/arpadroid.config.js",
@@ -87,7 +87,7 @@
     },
     "peerDependencies": {
         "@arpadroid/signals": "^0.0.2",
-        "@arpadroid/tools-iso": "^0.0.3"
+        "@arpadroid/tools-iso": ">=0.0.3 <0.1.0"
     },
     "devDependencies": {
         "@arpadroid/module": "file:../module",
