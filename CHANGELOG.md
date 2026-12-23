@@ -2,6 +2,16 @@
 
 All notable changes to `@arpadroid/tools` will be documented in this file.
 
+## 0.1.1 - 2026-12-24
+
+### Fixed
+
+- Removed the `NodeJS.Timeout` dependency from browser-facing search declarations.
+
+## 0.1.0 - 2026-12-23
+
+- Published the expanded ESM utility library and generated declaration entry points.
+
 ## 0.0.2 - 2026-12-23
 
 - Corrected the `./object` export to target the browser object utility module.

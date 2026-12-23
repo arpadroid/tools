@@ -1,6 +1,6 @@
 {
     "name": "@arpadroid/tools",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "description": "A modern front-end-focused JavaScript utility library.",
     "exports": {
         "./arpadroid.config": "./src/arpadroid.config.js",
@@ -49,7 +49,7 @@
         "clean": "arpadroid-clean",
         "check:types": "arpadroid-check-types",
         "lint": "arpadroid-lint src",
-        "prepublishOnly": "npm run clean && npm run build && npm run check:types && npm run lint && npm test",
+        "prepublishOnly": "npm run clean && npm install --dry-run=false && npm run build && npm run check:types && npm run lint && npm test",
         "initialize": "arpadroid-initialize"
     },
     "engines": {

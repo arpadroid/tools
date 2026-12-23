@@ -79,6 +79,8 @@ export class SearchTool {
 
     /** @type {number | undefined} */
     debounceSearchTimeout;
+    /** @type {ReturnType<typeof setTimeout> | undefined} */
+    _searchTimeout;
 
     /**
      * Creates a new SearchTool instance.
