@@ -1,4 +1,3 @@
-/* eslint-disable sonarjs/no-ignored-exceptions */
 /** @type {HTMLElement} */
 let colorNode;
 

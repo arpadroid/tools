@@ -21,11 +21,7 @@ export function normalizeClientCoords(event) {
 /**
  * Normalizes a touch event by extracting relevant properties.
  * @param {TouchEvent | MouseEvent } _event - The touch event to normalize.
- * @returns {{
- *  clientX: number,
- *  clientY: number,
- *  target: HTMLElement | null
- * }} The normalized touch event.
+ * @returns {{ clientX: number, clientY: number, target: HTMLElement | null }} The normalized touch event.
  */
 export function normalizeTouchEvent(_event) {
     /** @type {Record<string, unknown>} */

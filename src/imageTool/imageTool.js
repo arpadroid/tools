@@ -1,5 +1,5 @@
 /**
- * @typedef {import('../types').CropType} CropType
+ * @typedef {import('../types.js').CropType} CropType
  */
 
 /**
@@ -74,7 +74,7 @@ export function crop(image, opt = { ...DEFAULT_CROP }) {
  * Calculates the maximum size based on the screen dimensions.
  * @param {number} [maxSize] - The maximum size of the image.
  * @param {number[]} [breaks] - The breakpoints.
- * @returns {number} - The maximum size.
+ * @returns {number} The first breakpoint above the largest screen dimension, or the fallback maximum.
  */
 export function getMaximumSize(maxSize = 2500, breaks = [500, 1000, 1500, 2000]) {
     let size = maxSize;

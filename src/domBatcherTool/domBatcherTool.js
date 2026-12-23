@@ -1,10 +1,10 @@
 /**
- * @typedef {import('./domBatcherTool.types').BatchWriteType} BatchWriteType
- * @typedef {import('./domBatcherTool.types').WriteType} WriteType
- * @typedef {import('./domBatcherTool.types').DomBatcherToolConfigType} DomBatcherToolConfigType
- * @typedef {import('./domBatcherTool.types').BatchWriteMapType} BatchWriteMapType
- * @typedef {import('./domBatcherTool.types').BatchValueType} BatchValueType
- * @typedef {import('./domBatcherTool.types').PropWriteType} PropWriteType
+ * @typedef {import('./domBatcherTool.types.js').BatchWriteType} BatchWriteType
+ * @typedef {import('./domBatcherTool.types.js').WriteType} WriteType
+ * @typedef {import('./domBatcherTool.types.js').DomBatcherToolConfigType} DomBatcherToolConfigType
+ * @typedef {import('./domBatcherTool.types.js').BatchWriteMapType} BatchWriteMapType
+ * @typedef {import('./domBatcherTool.types.js').BatchValueType} BatchValueType
+ * @typedef {import('./domBatcherTool.types.js').PropWriteType} PropWriteType
  */
 import { isObject, mergeObjects } from '@arpadroid/tools-iso';
 import { attr } from '../nodeTool/nodeTool.js';
@@ -207,7 +207,7 @@ export class DomBatcherTool {
     /**
      * Writes to the specified element using a method and value.
      * @param {Element} element
-     * @param {import('./domBatcherTool.types').MethodWriteType} method
+     * @param {import('./domBatcherTool.types.js').MethodWriteType} method
      * @param {any} value
      * @param {Pick<DomBatcherToolConfigType, 'batchSize' | 'timeout'>} [config]
      * @returns {Promise<void | boolean>}

@@ -1,6 +1,6 @@
 {
     "name": "@arpadroid/tools",
-    "version": "0.0.2",
+    "version": "0.0.3",
     "description": "A modern front-end-focused JavaScript utility library.",
     "exports": {
         ".": {
@@ -8,8 +8,8 @@
             "import": "./dist/arpadroid-tools.js"
         },
         "./object": {
-            "types": "./dist/@types/objectTool/objectTool.d.ts",
-            "default": "./src/objectTool/objectTool.js"
+            "types": "./dist/@types/domObjectTool/domObjectTool.d.ts",
+            "default": "./src/domObjectTool/domObjectTool.js"
         },
         "./node": {
             "types": "./dist/@types/nodeTool/nodeTool.d.ts",
@@ -20,13 +20,22 @@
             "default": "./src/htmlTool/htmlTool.js"
         }
     },
+    "main": "./dist/arpadroid-tools.js",
     "types": "./dist/@types/types.compiled.d.ts",
     "type": "module",
     "sideEffects": false,
     "files": [
         "src/",
+        "!src/**/*.test.js",
+        "!src/arpadroid.config.js",
+        "!src/rollup.config.mjs",
         "dist/",
+        "!dist/@types/**/*.test.d.ts",
+        "!dist/@types/**/*.test.d.ts.map",
+        "!dist/@types/arpadroid.config.*",
+        "!dist/@types/rollup.config.*",
         "README.md",
+        "CHANGELOG.md",
         "LICENSE"
     ],
     "scripts": {
@@ -39,11 +48,13 @@
         "build:types": "tsc --declaration --emitDeclarationOnly --outDir dist",
         "clean": "arpadroid-clean",
         "check:types": "arpadroid-check-types",
+        "lint": "arpadroid-lint src",
+        "prepublishOnly": "npm run clean && npm run build && npm run check:types && npm run lint && npm test",
         "initialize": "arpadroid-initialize"
     },
     "engines": {
-        "node": ">=18.0.0",
-        "npm": ">=9.0.0"
+        "node": ">=22.22.0",
+        "npm": ">=10.9.3"
     },
     "repository": {
         "type": "git",
@@ -75,8 +86,8 @@
         "registry": "https://registry.npmjs.org/"
     },
     "peerDependencies": {
-        "@arpadroid/signals": "file:../signals",
-        "@arpadroid/tools-iso": "file:../tools-iso"
+        "@arpadroid/signals": "^0.0.2",
+        "@arpadroid/tools-iso": "^0.0.2"
     },
     "devDependencies": {
         "@arpadroid/module": "file:../module",

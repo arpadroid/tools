@@ -3,7 +3,7 @@
  * @description A set of tools for placing nodes in the document.
  */
 /**
- * @typedef {import("../placeTool/placeTool.types").PlaceToolOptionsType} PlaceToolOptionsType
+ * @typedef {import('./placeTool.types.js').PlaceToolOptionsType} PlaceToolOptionsType
  */
 import { style } from '../nodeTool/nodeTool';
 import { mergeObjects } from '@arpadroid/tools-iso';
@@ -17,7 +17,7 @@ const defaultOptions = {
     offset: 4,
     verticalOffset: 4,
     horizontalOffset: 4,
-    container: document.getElementById('storybook-root') || document.body
+    container: undefined
 };
 
 /**
@@ -26,7 +26,9 @@ const defaultOptions = {
  * @returns {PlaceToolOptionsType} - The merged options.
  */
 const getOptions = (options = {}) => {
-    return mergeObjects(defaultOptions, options);
+    const defaultContainer =
+        typeof document !== 'undefined' ? document.getElementById('storybook-root') || document.body : null;
+    return mergeObjects(defaultOptions, { container: defaultContainer, ...options });
 };
 
 /**

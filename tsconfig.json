@@ -1,7 +1,7 @@
 {
     "extends": "./node_modules/@arpadroid/module/src/tsconfig/esnext/tsconfig.json",
     "include": ["src/index.js", "src/**/*"],
-    "exclude": ["./node_modules", "dist"],
+    "exclude": ["./node_modules", "dist", "src/**/*.test.js", "src/**/*.mjs"],
     "compilerOptions": {
         "tsBuildInfoFile": "./.tmp/.tsbuildinfo",
         "rootDir": "./src",

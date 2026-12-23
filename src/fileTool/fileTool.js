@@ -1,5 +1,5 @@
 /**
- * @typedef {import('./fileTool.types').FilePayloadType} FilePayloadType
+ * @typedef {import('./fileTool.types.js').FilePayloadType} FilePayloadType
  */
 
 import { formatBytes } from '@arpadroid/tools-iso';
@@ -116,7 +116,6 @@ export function processFile(file) {
  * If a File object, it will be processed to get the extension.
  * @returns {string}
  */
-// eslint-disable-next-line sonarjs/cognitive-complexity
 export function getFileType(ext) {
     ext instanceof File && (ext = getExtension(ext));
     if (typeof ext !== 'string') {

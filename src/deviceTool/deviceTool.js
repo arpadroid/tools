@@ -93,7 +93,7 @@ export function isIOsSafari() {
 
 /**
  * Returns the width of the viewport.
- * @returns {number} The width of the viewport.
+ * @returns {number} The greater of the document and window widths.
  */
 export function getViewportWidth() {
     return Math.max(document.documentElement.clientWidth || 0, window.innerWidth || 0);
@@ -101,7 +101,7 @@ export function getViewportWidth() {
 
 /**
  * Returns the height of the viewport.
- * @returns {number} The height of the viewport.
+ * @returns {number} The greater of the document and window heights.
  */
 export function getViewportHeight() {
     return Math.max(document.documentElement.clientHeight || 0, window.innerHeight || 0);
@@ -109,7 +109,7 @@ export function getViewportHeight() {
 
 /**
  * Returns the size of the viewport.
- * @returns {number[]} The size of the viewport.
+ * @returns {number[]} Width followed by height.
  */
 export function getViewportSize() {
     return [getViewportWidth(), getViewportHeight()];

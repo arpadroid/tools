@@ -1,7 +1,5 @@
-import '@arpadroid/module/types';
-
-export { SettableType, CallableType, AbstractContentInterface } from './common.types';
-export { PlaceToolOptionsType } from './placeTool/placeTool.types';
+export { SettableType, CallableType, AbstractContentInterface } from './common.types.js';
+export { PlaceToolOptionsType } from './placeTool/placeTool.types.js';
 
 export { UnsubscribeType, ObserverInstanceType } from '@arpadroid/signals';
 
@@ -9,11 +7,11 @@ export {
     SearchResultType,
     SearchToolConfigType,
     SearchToolCallbackType
-} from './searchTool/searchTool.types';
+} from './searchTool/searchTool.types.js';
 
-export { DocumentType, NodeType, AnyEvent } from './nodeTool/nodeTool.types';
-export { CropType } from './imageTool/imageTool.types';
-export { FilePayloadType } from './fileTool/fileTool.types';
+export { DocumentType, NodeType, AnyEvent } from './nodeTool/nodeTool.types.js';
+export { CropType } from './imageTool/imageTool.types.js';
+export { FilePayloadType } from './fileTool/fileTool.types.js';
 
 export {
     DomBatcherToolConfigType,
@@ -24,4 +22,4 @@ export {
     WriteType,
     MethodWriteType,
     PropWriteType
-} from './domBatcherTool/domBatcherTool.types';
+} from './domBatcherTool/domBatcherTool.types.js';

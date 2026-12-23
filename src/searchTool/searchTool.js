@@ -5,7 +5,7 @@ import { sanitizeSearchInput } from '@arpadroid/tools-iso';
 /**
  * @typedef {import('@arpadroid/signals/observerTool').ObserverType} ObserverType
  * @typedef {import('@arpadroid/signals/observerTool').ListenerType} ListenerType
- * @typedef {import('./searchTool.types').SearchToolConfigType} SearchToolConfigType
+ * @typedef {import('./searchTool.types.js').SearchToolConfigType} SearchToolConfigType
  */
 
 /**
@@ -76,6 +76,9 @@ export function addSearchMatchMarkers(
 export class SearchTool {
     /** @type {string} */
     _prevValue = '';
+
+    /** @type {number | undefined} */
+    debounceSearchTimeout;
 
     /**
      * Creates a new SearchTool instance.

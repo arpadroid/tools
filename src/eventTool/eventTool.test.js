@@ -17,7 +17,6 @@ describe('eventTool', () => {
         it('should normalize touch event coordinates if Touch API available', () => {
             // Skip if Touch is not available (JSDOM)
             if (typeof Touch === 'undefined') {
-                // eslint-disable-next-line sonarjs/no-trivial-assertions
                 expect(true).toBe(true);
                 return;
             }
@@ -41,7 +40,6 @@ describe('eventTool', () => {
         it('should return zero coordinates for touch event with no touches', () => {
             // Skip if TouchEvent is not available (JSDOM)
             if (typeof TouchEvent === 'undefined') {
-                // eslint-disable-next-line sonarjs/no-trivial-assertions
                 expect(true).toBe(true);
                 return;
             }
@@ -89,7 +87,6 @@ describe('eventTool', () => {
         it('should normalize touch event', () => {
             // Skip if Touch is not available (JSDOM)
             if (typeof Touch === 'undefined') {
-                // eslint-disable-next-line sonarjs/no-trivial-assertions
                 expect(true).toBe(true);
                 return;
             }
@@ -134,7 +131,6 @@ describe('eventTool', () => {
         it('should handle touch event with no target found', () => {
             // Skip if Touch is not available (JSDOM)
             if (typeof Touch === 'undefined') {
-                // eslint-disable-next-line sonarjs/no-trivial-assertions
                 expect(true).toBe(true);
                 return;
             }
