@@ -87,7 +87,7 @@
     },
     "peerDependencies": {
         "@arpadroid/signals": "^0.0.2",
-        "@arpadroid/tools-iso": ">=0.0.3 <0.1.0"
+        "@arpadroid/tools-iso": "^0.0.4"
     },
     "devDependencies": {
         "@arpadroid/module": "file:../module",
