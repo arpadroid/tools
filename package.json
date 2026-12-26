@@ -1,6 +1,6 @@
 {
     "name": "@arpadroid/tools",
-    "version": "0.1.2",
+    "version": "1.1.0",
     "description": "A modern front-end-focused JavaScript utility library.",
     "exports": {
         "./arpadroid.config": "./src/arpadroid.config.js",
@@ -85,14 +85,17 @@
         "access": "public",
         "registry": "https://registry.npmjs.org/"
     },
-    "peerDependencies": {
-        "@arpadroid/signals": "^0.0.2",
-        "@arpadroid/tools-iso": "^0.0.4"
-    },
     "devDependencies": {
         "@arpadroid/module": "file:../module",
-        "@arpadroid/signals": "^0.0.2",
-        "@arpadroid/tools-iso": "^0.0.4",
+        "@arpadroid/signals": "^1.1.0",
+        "@arpadroid/tools-iso": "^1.1.0",
         "@babel/preset-env": "^8.1.5"
+    },
+    "peerDependencies": {
+        "@arpadroid/signals": "^1.1.0",
+        "@arpadroid/tools-iso": "^1.1.0"
+    },
+    "allowScripts": {
+        "file:../../../module": true
     }
 }
