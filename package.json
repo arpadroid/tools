@@ -1,6 +1,6 @@
 {
     "name": "@arpadroid/tools",
-    "version": "1.1.0",
+    "version": "1.1.3",
     "description": "A modern front-end-focused JavaScript utility library.",
     "exports": {
         "./arpadroid.config": "./src/arpadroid.config.js",
@@ -89,17 +89,39 @@
         "registry": "https://registry.npmjs.org/"
     },
     "devDependencies": {
-        "@arpadroid/module": "file:../module",
-        "@arpadroid/signals": "^1.1.0",
-        "@arpadroid/tools-iso": "^1.1.0",
+        "@arpadroid/module": "^1.1.3",
+        "@arpadroid/signals": "^1.1.3",
+        "@arpadroid/tools-iso": "^1.1.3",
         "@babel/core": "^8.1.9",
         "@babel/preset-env": "^8.1.5"
     },
     "peerDependencies": {
-        "@arpadroid/signals": "^1.1.0",
-        "@arpadroid/tools-iso": "^1.1.0"
+        "@arpadroid/signals": "^1.1.3",
+        "@arpadroid/tools-iso": "^1.1.3"
     },
     "allowScripts": {
-        "file:../../../module": true
+        "@arpadroid/module@1.1.3": false,
+        "@parcel/watcher@2.6.0": true,
+        "esbuild@0.28.2": true,
+        "fsevents@2.3.3": true,
+        "jest-console-group-reporter@1.1.1": true,
+        "rs-module-lexer@2.9.0": true
+    },
+    "overrides": {
+        "@types/jsdom": "^30.0.0",
+        "jsdom": "^29.1.1",
+        "@jest/reporters": {
+            "glob": "^15.0.19"
+        },
+        "jest-config": {
+            "glob": "^15.0.19"
+        },
+        "jest-runtime": {
+            "glob": "^15.0.19"
+        },
+        "test-exclude": {
+            "glob": "^15.0.19",
+            "minimatch": "^11.0.8"
+        }
     }
 }
