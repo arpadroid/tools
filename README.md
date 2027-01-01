@@ -8,6 +8,21 @@
 
 > Browser-focused JavaScript utilities for DOM nodes, HTML, events, files, images, page state, search, placement, lazy loading, and custom elements. The package is ESM-only and re-exports the isomorphic utilities and observer API used by the Arpadroid ecosystem.
 
+<details class="toc">
+<summary><strong>📑 Table Of Contents</strong></summary>
+
+- [Features](#-features)
+- [Installation](#-installation)
+- [Quick Start](#-quick-start)
+- [API Areas](#-api-areas)
+- [Module Format and Types](#-module-format-and-types)
+- [Development](#-development)
+- [Arpadroid Ecosystem](#-arpadroid-ecosystem)
+- [Contributing](#contributing)
+- [License](#-license)
+
+</details>
+
 ## ✨ Features
 
 🎨 **DOM Utilities** - Attribute, style, content, viewport, and placement helpers<br>
